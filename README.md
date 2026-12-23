@@ -237,7 +237,7 @@ https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screen
 
 \* \*\*IDE \& Debugger:\*\* SASM configured for x86-64 with NASM assembler and GDB debugger.
 
-\* \*\*Source File:\*\* `register\_analyzer.asm`
+\* \*\*Source File:\*\* [`register\_analyzer.asm`](https://github.com/Assiya999/assignment2-register-analyzer/tree/main)
 
 
 
