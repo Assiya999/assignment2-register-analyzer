@@ -66,9 +66,11 @@ When writing to `AL` or `AX`, only the corresponding lower 8 or 16 bits of `RAX`
 
 \### SASM Register Screenshots
 
-\*----------------------------------------------------------------------------
+\* https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-42-19.jpg
+https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-42-40.jpg
 
-\* -----------------------------------------------------------------------------------
+\* https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-42-48.jpg
+https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-42-56.jpg
 
 
 
