@@ -113,10 +113,15 @@ where `Scale` is `1`, `2`, `4`, or `8` (here `8` for `qword` elements).
 
 
 \### SASM Memory \& Addressing Screenshots
+
 https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-43-06.jpg
+
 https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-43-12.jpg
+
 https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-43-16.jpg
+
 https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-43-22.jpg
+
 https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-43-30.jpg
 
 
@@ -208,7 +213,13 @@ Using `bit\_a = 0x3C` (`0011 1100b`) and `bit\_b = 0x0F` (`0000 1111b`) in 8-bit
 
 \### SASM Bitwise Screenshots
 
-\* !\[Bitwise AND, OR, XOR, and NOT results](screenshots/bitwise\_results.png)
+https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-43-48.jpg
+
+https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-43-53.jpg
+
+https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-43-57.jpg
+
+https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-44-01.jpg
 
 
 
