@@ -113,10 +113,11 @@ where `Scale` is `1`, `2`, `4`, or `8` (here `8` for `qword` elements).
 
 
 \### SASM Memory \& Addressing Screenshots
-
-\* !\[Direct and indirect addressing](screenshots/addr\_indirect.png)
-
-\* !\[Based-indexed and displacement addressing](screenshots/addr\_indexed.png)
+https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-43-06.jpg
+https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-43-12.jpg
+https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-43-16.jpg
+https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-43-22.jpg
+https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-43-30.jpg
 
 
 
