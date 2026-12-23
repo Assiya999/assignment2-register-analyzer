@@ -163,11 +163,11 @@ https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screen
 
 \### SASM Flags Screenshots
 
-\* !\[ZF experiment (25 - 25)](screenshots/flags\_zf.png)
+\* https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-43-35.jpg
 
-\* !\[CF and SF experiment (3 - 5 in AX)](screenshots/flags\_cf\_sf.png)
+\* https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-43-39.jpg
 
-\* !\[OF experiment (127 + 1 in AL)](screenshots/flags\_of.png)
+\* https://github.com/Assiya999/assignment2-register-analyzer/blob/main/docs/screenshots/photo_2026-12-23_18-43-44.jpg
 
 
 
